@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vishnu PK Portfolio</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<style>
+body{margin:0;background:#F4F6F8;color:#0F172A;font-family:Inter,system-ui,sans-serif}
+a{color:#1D4ED8}a:hover{color:#1E3A8A}
+</style>
+</helmet>
+
+<div style="width: 100%; box-sizing: border-box; background: #F4F6F8; color: #0F172A; font-family: Inter, system-ui, sans-serif; line-height: 1.6">
+
+<!-- HERO -->
+<header style="background-color: #0B1220; background-image: linear-gradient(#16223A 1px, transparent 1px), linear-gradient(90deg, #16223A 1px, transparent 1px); background-size: 48px 48px; color: #E6EDF7">
+<div style="max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 0 24px 72px; display: flex; flex-direction: column; gap: 56px">
+
+<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; padding-top: 12px">
+<a href="#top" style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 18px; color: #E6EDF7; text-decoration: none; padding: 12px 0; min-height: 20px">Vishnu PK</a>
+<div style="display: flex; flex-wrap: wrap; gap: 0 8px">
+<a href="#projects" style="color: #A9B7CC; text-decoration: none; padding: 12px 10px; font-size: 14px">Projects</a>
+<a href="#skills" style="color: #A9B7CC; text-decoration: none; padding: 12px 10px; font-size: 14px">Skills</a>
+<a href="#background" style="color: #A9B7CC; text-decoration: none; padding: 12px 10px; font-size: 14px">Background</a>
+<a href="#contact" style="color: #5EEAD4; text-decoration: none; padding: 12px 10px; font-size: 14px; font-weight: 600">Contact</a>
+</div>
+</nav>
+
+<div id="top" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #5EEAD4">Puduvai Kottilil Vishnu · Data Analyst</p>
+<h1 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(40px, 7vw, 76px); line-height: 1.02; letter-spacing: -0.02em; color: #FFFFFF; text-wrap: balance">Raw data in. Explainable decisions out.</h1>
+<p style="margin: 0; font-size: 18px; max-width: 60ch; color: #A9B7CC">Final-year B.Tech student in CSE (AI &amp; ML). I build end-to-end analytics, from exploratory analysis and feature engineering to predictive models and dashboards, and I use SHAP so every prediction can be explained to the people who rely on it.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#contact" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 24px; background: #5EEAD4; color: #0B1220; font-weight: 600; text-decoration: none; border-radius: 4px">Contact me</a>
+<button type="button" onClick="{{ downloadResume }}" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 24px; background: transparent; border: 1px solid #3A4A66; color: #E6EDF7; font-family: Inter, system-ui, sans-serif; font-size: 16px; font-weight: 500; border-radius: 4px; cursor: pointer">{{ dlShortLabel }}</button>
+<a href="#projects" style="display: inline-flex; align-items: center; min-height: 48px; box-sizing: border-box; padding: 0 24px; border: 1px solid #3A4A66; color: #E6EDF7; font-weight: 500; text-decoration: none; border-radius: 4px">See my projects</a>
+</div>
+</div>
+
+<div style="flex: 1 1 320px; min-width: 0; max-width: 460px; background: #0F1A2E; border: 1px solid #2A3A57; border-radius: 6px; padding: 20px 22px; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; line-height: 1.9; color: #A9B7CC">
+<div style="color: #5EEAD4">risk_analytics_dashboard</div>
+<div>model&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #E6EDF7">XGBoost + SMOTE</span></div>
+<div>target&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #E6EDF7">probability of default</span></div>
+<div>explain&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #E6EDF7">SHAP</span></div>
+<div>tuning&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #E6EDF7">cross validation</span></div>
+<div>delivery&nbsp;&nbsp;&nbsp;<span style="color: #E6EDF7">Streamlit, 5 pages</span></div>
+</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 0; border-top: 1px solid #2A3A57">
+<div style="flex: 1 1 200px; min-width: 0; padding: 24px 0 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF; font-variant-numeric: tabular-nums">8.63</span>
+<span style="font-size: 14px; color: #A9B7CC">CGPA, Mohan Babu University</span>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 24px 0 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF; font-variant-numeric: tabular-nums">3</span>
+<span style="font-size: 14px; color: #A9B7CC">end-to-end data projects</span>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 24px 0 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF; font-variant-numeric: tabular-nums">97.8%</span>
+<span style="font-size: 14px; color: #A9B7CC">accuracy, TriRetinaNet pipeline</span>
+</div>
+<div style="flex: 1 1 200px; min-width: 0; padding: 24px 0 0; display: flex; flex-direction: column; gap: 2px">
+<span style="font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 36px; color: #FFFFFF; font-variant-numeric: tabular-nums">2</span>
+<span style="font-size: 14px; color: #A9B7CC">Deloitte job simulations</span>
+</div>
+</div>
+
+</div>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects" style="max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #1D4ED8">Projects</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance">Three projects, each one taken from data to a working app</h2>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 20px; align-items: stretch">
+
+<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #D5DCE5; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Credit risk</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Risk Analytics Dashboard</h3>
+<p style="margin: 0; color: #475569">Analyzed credit data and built an end-to-end probability of default model, using SMOTE to correct class imbalance. Tuned it with cross validation and used SHAP to produce transparent, auditable risk insights.</p>
+<p style="margin: 0; color: #475569">Designed and deployed a five-page interactive dashboard with a custom UI on Streamlit Community Cloud, version-controlled on GitHub.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Python</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Pandas</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">XGBoost</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">SMOTE</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">SHAP</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Streamlit</span>
+</div>
+</article>
+
+<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #D5DCE5; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Customer analytics</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">Customer Churn Analysis &amp; Prediction</h3>
+<p style="margin: 0; color: #475569">Ran exploratory analysis and feature engineering on telecom customer data to find churn patterns, then built a stacking ensemble that outperformed single-model baselines.</p>
+<p style="margin: 0; color: #475569">Used SHAP to quantify the key churn drivers and turn model output into business insight. Shipped a Streamlit app for real-time churn risk scoring, with the full pipeline on GitHub.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Python</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Pandas</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Scikit-learn</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">XGBoost</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">SHAP</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Streamlit</span>
+</div>
+</article>
+
+<article style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #D5DCE5; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Final-year major project</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 24px; line-height: 1.2">TriRetinaNet: Retinal Disease Detection</h3>
+<p style="margin: 0; color: #475569">Co-developed a three-stage deep learning pipeline (U-Net, ConvNeXt and GhostNet) for retinal disease segmentation and classification, reaching 97.8% accuracy.</p>
+<p style="margin: 0; color: #475569">Evaluated on the IDRiD and ODIR datasets with ROC-AUC, precision, recall and F1-score, and deployed it through Streamlit for interactive predictions.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 8px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Python</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">TensorFlow / PyTorch</span>
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; background: #E8EEF9; color: #1E3A8A; padding: 4px 10px; border-radius: 4px">Streamlit</span>
+</div>
+</article>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #1D4ED8">Skills</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance">What I work with</h2>
+</div>
+
+<div style="display: flex; flex-direction: column; border-top: 1px solid #D5DCE5">
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0; border-bottom: 1px solid #D5DCE5">
+<div style="flex: 0 1 260px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Programming &amp; querying</div>
+<div style="flex: 1 1 320px; min-width: 0; font-size: 16px">Python, SQL</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0; border-bottom: 1px solid #D5DCE5">
+<div style="flex: 0 1 260px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Data analysis</div>
+<div style="flex: 1 1 320px; min-width: 0; font-size: 16px">Pandas, NumPy, exploratory data analysis, feature engineering, statistical modeling</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0; border-bottom: 1px solid #D5DCE5">
+<div style="flex: 0 1 260px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Visualization &amp; dashboards</div>
+<div style="flex: 1 1 320px; min-width: 0; font-size: 16px">Tableau, Matplotlib, Streamlit</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0; border-bottom: 1px solid #D5DCE5">
+<div style="flex: 0 1 260px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Machine learning &amp; analytics</div>
+<div style="flex: 1 1 320px; min-width: 0; font-size: 16px">Scikit-learn, XGBoost, classification, cross validation, hyperparameter tuning, model evaluation, SMOTE for imbalanced data, SHAP explainability, probability of default modeling</div>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 20px 0; border-bottom: 1px solid #D5DCE5">
+<div style="flex: 0 1 260px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Tools</div>
+<div style="flex: 1 1 320px; min-width: 0; font-size: 16px">Git, GitHub, Google Colab, VS Code</div>
+</div>
+
+</div>
+</section>
+
+<!-- BACKGROUND -->
+<section id="background" style="max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 88px 24px 0; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #1D4ED8">Background</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; letter-spacing: -0.01em; text-wrap: balance">Experience, certifications and education</h2>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em; color: #475569">Sep 2025 – Nov 2025</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">Artificial Intelligence Intern</h3>
+<p style="margin: 0; font-weight: 500">Slash Mark IT Solutions (OPC) Pvt Ltd</p>
+<p style="margin: 0; color: #475569">A two-month applied AI/ML internship, worth three academic credits, at an ISO 9001:2015 certified IT solutions firm. I worked on data and AI development tasks under industry mentorship.</p>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 6px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.04em; color: #475569">Final year</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: 20px; line-height: 1.25">B.Tech, Computer Science &amp; Engineering (AI &amp; ML)</h3>
+<p style="margin: 0; font-weight: 500">Mohan Babu University</p>
+<p style="margin: 0; color: #475569">CGPA 8.63</p>
+</div>
+
+</div>
+
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-weight: 500; font-size: 13px; letter-spacing: 0.04em; text-transform: uppercase; color: #475569">Certifications</h3>
+<div style="display: flex; flex-direction: column; border-top: 1px solid #D5DCE5">
+<div style="padding: 14px 0; border-bottom: 1px solid #D5DCE5">Deloitte Data Analytics Job Simulation: Data Analysis &amp; Forensic Technology</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D5DCE5">Deloitte Technology Job Simulation: Coding &amp; Development</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D5DCE5">ServiceNow Certified System Administrator (CSA) and Certified Application Developer (CAD)</div>
+<div style="padding: 14px 0; border-bottom: 1px solid #D5DCE5">Cisco NetAcad: Python Essentials and Introduction to Cybersecurity</div>
+</div>
+<p style="margin: 0; padding-top: 8px; color: #475569"><span style="font-weight: 600; color: #0F172A">Languages:</span> Telugu, Hindi, English, Malayalam, Tamil</p>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact" style="margin-top: 96px; background: #0B1220; color: #E6EDF7">
+<div style="max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: 72px 24px 56px; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Space Grotesk', Inter, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.01em; color: #FFFFFF; text-wrap: balance">Open to data analyst roles</h2>
+<p style="margin: 0; color: #A9B7CC; max-width: 52ch">If you are hiring for an analytics team that works with credit, customer or risk data, I would like to hear from you.</p>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; max-width: 520px; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=pkv210804@gmail.com&amp;su=Data%20Analyst%20opportunity" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; box-sizing: border-box; padding: 0 28px; background: #5EEAD4; color: #0B1220; font-weight: 600; font-size: 16px; text-decoration: none; border-radius: 4px; flex: 1 1 200px">Send me an email</a>
+<button type="button" onClick="{{ downloadResume }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; box-sizing: border-box; padding: 0 28px; background: transparent; border: 1px solid #5EEAD4; color: #5EEAD4; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 16px; border-radius: 4px; cursor: pointer; flex: 1 1 200px">{{ dlLabel }}</button>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; background: #0F1A2E; border: 1px solid #2A3A57; border-radius: 6px; padding: 8px 8px 8px 16px">
+<span style="flex: 1 1 200px; min-width: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #E6EDF7; overflow-wrap: anywhere">pkv210804@gmail.com</span>
+<button type="button" onClick="{{ copyEmail }}" style="min-height: 44px; padding: 0 16px; background: transparent; border: 1px solid #3A4A66; border-radius: 4px; color: #E6EDF7; font-family: Inter, system-ui, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer">{{ copyLabel }}</button>
+</div>
+<p style="margin: 0; font-size: 13px; color: #A9B7CC">The email button opens a Gmail draft in a new tab. Not on Gmail? Use <a href="https://outlook.live.com/mail/0/deeplink/compose?to=pkv210804@gmail.com&amp;subject=Data%20Analyst%20opportunity" target="_blank" rel="noopener" style="color: #5EEAD4">Outlook</a>, your <a href="mailto:pkv210804@gmail.com?subject=Data%20Analyst%20opportunity" style="color: #5EEAD4">mail app</a>, or copy the address above. If the resume does not download, <a href="./assets/fbb0040903a2e726ef1cdca1dc179b63.pdf" target="_blank" rel="noopener" style="color: #5EEAD4">open the PDF</a> and save it from there.</p>
+<div style="display: flex; flex-direction: column; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px">
+<a href="https://linkedin.com/in/vishnu-pk-b14481254" target="_blank" rel="noopener" style="padding: 12px 0; color: #5EEAD4; text-decoration: none; overflow-wrap: anywhere">linkedin.com/in/vishnu-pk-b14481254</a>
+<a href="https://github.com/pkvishnu137" target="_blank" rel="noopener" style="padding: 12px 0; color: #5EEAD4; text-decoration: none; overflow-wrap: anywhere">github.com/pkvishnu137</a>
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2600}}'>
+class Component extends DCLogic {
+state = { copied: '', saved: '' };
+renderVals() {
+const labels = { '': 'Copy email', ok: 'Copied', fail: 'Select and copy' };
+const dl = { '': ['Download resume (PDF)', 'Resume (PDF)'], ok: ['Resume saved', 'Resume saved'], fail: ['Use the PDF link below', 'Use the PDF link below'] };
+const d = dl[this.state.saved] || dl[''];
+return {
+dlLabel: d[0],
+dlShortLabel: d[1],
+downloadResume: async () => {
+const flag = (v) => {
+this.setState({ saved: v });
+setTimeout(() => this.setState({ saved: '' }), 4000);
+};
+try {
+const bin = atob('JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgOCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCA3IDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago1IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgNyAwIFIgL1R5cGUgL0NhdGFsb2cKPj4KZW5kb2JqCjYgMCBvYmoKPDwKL0F1dGhvciAoUHVkdXZhaSBLb3R0aWxpbCBWaXNobnUpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMDYxMjM5MzErMDUnMDAnKSAvQ3JlYXRvciAoXCh1bnNwZWNpZmllZFwpKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMDYxMjM5MzErMDUnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAoXCh1bnNwZWNpZmllZFwpKSAvVGl0bGUgKFZpc2hudSBQSyAtIERhdGEgQW5hbHlzdCBSZXN1bWUpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKNyAwIG9iago8PAovQ291bnQgMSAvS2lkcyBbIDQgMCBSIF0gL1R5cGUgL1BhZ2VzCj4+CmVuZG9iago4IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDMwNDUKPj4Kc3RyZWFtCkdhdTBGPkJlZjQmcTgwMVIkWCIqYzJybEE+aFlOM0pZW0I4S0VmbDRwS0czOEhOSXFtYWQkREpmZGY7ZC9CUG1kXGEyQC9qOGY+JVJhSiUkOlolLHQ1UlVjUmZbaGVdcGMrJVFrNzBJKGJqV0A7Um0sJUxANUw0RUljQkcnJSVPMTJwbXFfXU5uXFlbSUwhYWJqU01OVCdtLidqJidcLllqbi45UkZQOzJBZUhXUUZxKUFWVzBdVSY1TDNNZjVcMU00LVswQ0JwMWVLXVtfQjIqW2FzX25HPDM6RmwjNGxhZXMwJEcjYks2KGVTUzVLKTpAKS1TTiRVOUI5MDh1QTEiVU0vPy9LXnJsLko6N3FNcyQ9IzlbKUU5Qz1hQWUqPUM+cy9mYHM9WWdhSEpHI1QvT00oWktiM3EnWmdnIzRzcTdEVy9aXVgkJVFCKEVYKkIzSltoNldpJVNNJzpNYWFKPmJqKWxoRmMwTFliRldAVUYjMTJ1bmQqVi5VU1E9KmFMOUs+P0ZwTC9db0RdZ2o/QUEhcHAlYDhaKWRjRDtRUz8lYl0nQTJOPFEwbD5aaCpCTCEnYTN1cGpDTlZIQGFpQlUiTzpwKkMjJ2RcKD5KQjRoLyReaUhDIm9yMTtYT2c/ZnJnSkFMVFtuXzUoZjIjYz8yIXA/QnBIbzkzQkcidCYrTkBiYkwrLkk8W2Y8RDFfQWc6RWZEQiZGXjMvK0VWYD5MKHA3YF1dbSJyR2BQRklSLU4lW3RIUkM8QlUzLGFwdWonPUxtWlVnVS1pbjFnYjUiNXNoW1FuWWVhI2tWOkUhcU46YDcwQGhCNmFASnFxXChFbUBBam9vQFk8KTtNZ20qSjg+OmduSylIIlwtRSpyXio+NG84MVlAUypacDFgXSt1LGdjVkFrMWo3KitfXWBXT0BAOHMzSjpMZnVHOE9jYjVwOzgrTk1RdTtTI24yZWUtPmgzPVVHWFBMTy0+PlR1ZW1WPT4kcVpuSTJVYDoxYmMjRXJtJSx0ZSZKLEM0US8iPk5hY0ZZS2ItY2JdK2QkbiRbS1NVQl5zWj1SVjE8U1Q9KTRvRiNIVSFAcXBfNXJROiwubGs+KktSOT9PM2lmIUFkRDwyRzhxSXUic3NGMyUpbEUnbWBCXk1VaCFSQG1fbkJrOSsxJ21wWmY6YyhxOHJFV2hsJ1FMdWRBKDpGJUU0NXFZKjhKPCJAZTgiKmRwdFFwcT1WZidub0BkTUsvLm9zK2hiT11Rc247LT8vb24tZyE2IyFBVClpVDdrXj9BRDtmVTFXVHFsI3FeITM9P1xIUkFia241am0mKnVLUSF1JTIqMUhwaEtlRm10L2BqJi1lciwrYUMvPjktJDhCKUAhVj1dSC4rcFFbJG1jc2hsTTlmQEYqXmVwUWI9Pkg7Jl11QU1tR0k3azpBRD1aY2wpVjlwTVMhQDtxTFw5RWQ2bnBcNyY5XDsoSkIkZC4nVmg3dEhKJGk1NypEYUJPZjZta1pBN1tOZDxaTVpeTjYrP1NdJjM4OFEuW3RbN09RNChuVElVWVguN15tOVAmXk5kLExudEZCLDhwQldaLFA3aS0iaGRpaEkoLW0mLGRqN0lPb1dvRChXWVY7Tms0MXMzVC9acVhARDckOEJFOHNsTzNMN28naUsjJ3FccTpCJXVGWmdoX1UsSiR1S0ZvODdBRTJESVsrU1xYR2pkTytMPHEkMyRXQUw/cSoibz8lWWYzdTtQcj1faGErL2VGTEVVUDMnX2w7S2pgNllsJTgzM0gyM1tXbFluI2NNQk5CMixLaSxxU1xbUVo9OTRBUkYoY0hmR3IxbWlmR2ZJWTVIPT5hXU41YltZQkhpRXJzYCEmLSMkNmc5LXVoJS9LZ1o8ZmdFJExtM29cPjA6Tj5QZ3FTaSxTRyhAQGFQIVUsLmI5Mkg/ND50W2haXERQIXIzP3ImL2wuXkdCdTkkQVppcERcaVVeZT1vXiRIQSJxQSxta1dacSMnVihZUC1EJ1JWM1kpPlUocFI4VyQrIjk8VV5PVEVENlQ/bDFfaSNAcDprXXFxLXFoNyNESEFFKGEkYSNvVDVjUlpeLjlYIzchUThRbz5dW2VQV0RjbzItJUl0NiReSGNzPzIodVYxPSRtWi1cJCdEKysuU3FGKjcoJFQ/QnAqJS8waVohIWRsS1AwLG5uJVNuSVFGQEVEb0pwLm4wU2FGRyNSK1hSUDxxJVhxNmYicC81NVsjIVthJSJeXyszPUo6cVZxX0ZKSjtILFo6YSFBOVdNbmE3OmlKIj9YbDBFL0J0ayJmXzVtLypYWWAjQVN0Z3RUM2dLVj9LViQlOzA1Jk9nW1J0Jy1GNUQ3NEFBIj8wSS4sXDpsPEQtR0V0OSpPZGp1ayRLJGdmQEEqQVVWSlFaSEEkcionPGdxZGxiO0BCLnBeSHE9cyZERDd0THQzdWIuUUdvXFVYQ0YjMEQ+bToudVsyT2spP2t1KUZVVGhfQWNHJTFNZ1RnOWldTTVuUiFUWj5qKDxzV2JlSSwmZW0rX2tvLz9DSDBvck4xLSJgQiNBR0hfOFw5O2dGZiM+WT0jazQoWlcrISxCQ111Y090K1BcSV1cUVInNjo1MzAqTGFFYTovTmtqKk5XVzg3V3U7aShjaCk4NkE3LihpckM8XjdbZiRfWVhFXGwmbm9PW11NSEBdOUckQEJPWUs+OiVbVEByJ1NsZD5nYVM/LFU9JlFSQmsiIjEpTm9DNm0ydDlBJmBQSV1HcFs1a3NmIUFEYUc/W0JVWE8yWmUpYStOYSltOWNHWWNmZSpVRF1FKlpuKCpUdSlRPF05TEZyJiwrRyNXS2dtQFd0OHE4U29rbXA7STpsIU9hTEVNdExFK0RBczZHJ3JLb1kkMyJZPVJeR3Q8SnBNRiZhJjk+Vzs4KlNLPSMiYGQ8VmlOQFNkaD1BVzJBcSNOTnEoIzFxV2JnJnIqQTJpTzI/aHE7JWVKP1NfMEtedXBGRTpBY1EpOClyUDsqU1FNM0g4clhENCw/NG9wUU9SdUhJMW01JVNUVFYrXVQ7XylbbSRfPWgiK1tCcGFSbSYhJkpZNmNuclVcUnNFa2JRXlk0I0hILkRrQjc/aFZdR15yKlNsWkVQSk8yVG1HT29gPjBqMGtKbFJBb3FHTmcoVk0pZFFDTGlDLGNqNSFpNjFVcVRAZ1F0a0xnJVwyT25VUSRfYkA7YVhwSFhvZkAuUnElJk9zUVFUQl4nUXNnJjZiNzFjUy09VUlMcj5cJjJnXElcanJzYCsvMks5IkthcSMmNkpENWtgMmtpRSsoclpkV2oqK1JrPVdoZG5WP25lZypmdUlPKHQxL2w9NFE8U1M9cEsoajRRPF49dFNwTmdOJW04TGoiJXQxLlxHSWtyVUJUYSIkPi9PUz87cy8jcUoqKGltPklQUW1TVEhOYmpaZCVqWCouUDgsO1hwQWBIV2ZUdG5dNyYlbGM8dGBNKy5uVCFyVj81NztQQ0FVW184Rm9HJE1lK0ZNMWhjblsmNCNLcWxpQyVfNGNdLS1WNjZYdDk+QCl1UVVRL2dQSSs2U00kJT5WTkc6PGBmSS1GKih0cltXK2lzKnA8PkM0cClDLiVJRSVgZWwyWGZEJyh1VWgiRG5MUFNxVVElPDNTQF5uO2c6WExzOjonTjdibFtZSTNDKjUnJEdaU19adTRhZlw5UjNMQDlMQSVNRDBOWT1UJVw7VyU1Rio7aE9CJ0dSV19nSjZGWyUvIXFjbldnODFASXMnO2peKG0kYkFUQVBwaFYjMjpGcktqY0kxWSltJjpJYlg7YjI5WUpJLE00S0NTWUpkbVZwZGhvQUJDRmwwWiQiSztVXUtRTCInaydlKyxkTi84RS9hKV9dQCQvJFVFQDUqQklhXChrJEhWR0hublRDQClEKzdaOls9cURacT0xbWxxL29MUCZVQyVzN1ppOyNeaT42PGtMb1ZrYFwiPl4hcDRyZ1ZGSHNdRkklaWB0bjZoUihlRVFIJj0rbFxmQDNnUjRSJDNvQy1QTTkhcnJfbjZbODZ+PmVuZHN0cmVhbQplbmRvYmoKeHJlZgowIDkKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDYxIDAwMDAwIG4gCjAwMDAwMDAxMDIgMDAwMDAgbiAKMDAwMDAwMDIwOSAwMDAwMCBuIAowMDAwMDAwMzIxIDAwMDAwIG4gCjAwMDAwMDA1MjQgMDAwMDAgbiAKMDAwMDAwMDU5MiAwMDAwMCBuIAowMDAwMDAwOTAwIDAwMDAwIG4gCjAwMDAwMDA5NTkgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8MWUxOWYyYjE1MjM1NzFmN2ZjZmEyYzBlMzgzOWM0YmE+PDFlMTlmMmIxNTIzNTcxZjdmY2ZhMmMwZTM4MzljNGJhPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyA2IDAgUgovUm9vdCA1IDAgUgovU2l6ZSA5Cj4+CnN0YXJ0eHJlZgo0MDk1CiUlRU9GCg==');
+const bytes = new Uint8Array(bin.length);
+for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+const blob = new Blob([bytes], { type: 'application/pdf' });
+const downloads = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
+if (!downloads) { flag('fail'); return; }
+await downloads.save({ filename: 'Vishnu-PK-Resume.pdf', data: blob });
+flag('ok');
+} catch (e) {
+if (e && e.code === 'declined') return;
+flag('fail');
+}
+},
+copyLabel: labels[this.state.copied] || labels[''],
+copyEmail: () => {
+const done = (v) => {
+this.setState({ copied: v });
+setTimeout(() => this.setState({ copied: '' }), 2500);
+};
+try {
+navigator.clipboard.writeText('pkv210804@gmail.com').then(() => done('ok'), () => done('fail'));
+} catch (e) {
+done('fail');
+}
+},
+};
+}
+}
+</script>
+</body>
+</html>
